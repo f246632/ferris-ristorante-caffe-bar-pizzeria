@@ -1,0 +1,61 @@
+{
+  "categories": [
+    {
+      "name": "Antipasti",
+      "items": [
+        {"name": "Bruschetta Classica", "description": "Gegrilltes Brot mit Tomaten, Knoblauch und Basilikum", "price": "€7.90"},
+        {"name": "Caprese", "description": "Mozzarella, Tomaten und frisches Basilikum", "price": "€9.50"},
+        {"name": "Vitello Tonnato", "description": "Kalbfleisch mit Thunfischsauce", "price": "€12.90"}
+      ]
+    },
+    {
+      "name": "Pasta",
+      "items": [
+        {"name": "Spaghetti Carbonara", "description": "Hausgemachte Pasta mit Speck, Ei und Pecorino", "price": "€11.90"},
+        {"name": "Tagliatelle al Tartufo", "description": "Frische Bandnudeln mit Trüffel und Parmesan", "price": "€14.90"},
+        {"name": "Penne Arrabbiata", "description": "Scharfe Tomatensauce mit Knoblauch und Chili", "price": "€10.50"},
+        {"name": "Lasagne al Forno", "description": "Klassische Lasagne mit Bolognese", "price": "€12.50"}
+      ]
+    },
+    {
+      "name": "Pizza",
+      "items": [
+        {"name": "Pizza Margherita", "description": "Tomatensauce, Mozzarella und Basilikum", "price": "€8.90"},
+        {"name": "Pizza Prosciutto e Funghi", "description": "Schinken und Champignons", "price": "€10.90"},
+        {"name": "Pizza Quattro Formaggi", "description": "Vier verschiedene Käsesorten", "price": "€11.90"},
+        {"name": "Pizza Diavola", "description": "Scharfe Salami, Peperoni und Chili", "price": "€11.50"}
+      ]
+    },
+    {
+      "name": "Hauptgerichte",
+      "items": [
+        {"name": "Ossobuco alla Milanese", "description": "Geschmorte Kalbshaxe mit Risotto", "price": "€18.90"},
+        {"name": "Branzino al Forno", "description": "Gegrillter Wolfsbarsch mit Gemüse", "price": "€19.90"},
+        {"name": "Saltimbocca alla Romana", "description": "Kalbsschnitzel mit Salbei und Parmaschinken", "price": "€16.90"}
+      ]
+    },
+    {
+      "name": "Dolci",
+      "items": [
+        {"name": "Tiramisu", "description": "Klassisches italienisches Dessert", "price": "€6.50"},
+        {"name": "Panna Cotta", "description": "Mit Beerensauce", "price": "€5.90"},
+        {"name": "Tartufo", "description": "Schokoladen-Vanille-Eis mit Trüffel", "price": "€6.90"}
+      ]
+    },
+    {
+      "name": "Getränke",
+      "items": [
+        {"name": "Espresso", "description": "Italienischer Espresso", "price": "€2.50"},
+        {"name": "Cappuccino", "description": "Mit cremigem Milchschaum", "price": "€3.20"},
+        {"name": "Apfelschorle 0,4L", "description": "Erfrischende Apfelschorle", "price": "€4.00"},
+        {"name": "Berliner Pilsner 0,4L", "description": "Frisch gezapft", "price": "€4.20"}
+      ]
+    }
+  ],
+  "specialties": [
+    "Hausgemachte frische Pasta",
+    "Authentische italienische Pizza aus dem Steinofen",
+    "Täglich wechselnde Spezialitäten",
+    "Hervorragende Weinkarte"
+  ]
+}

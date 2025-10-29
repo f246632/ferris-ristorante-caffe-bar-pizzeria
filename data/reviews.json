@@ -1,0 +1,29 @@
+{
+  "google_rating": "4.0/5",
+  "total_reviews": "200+",
+  "tripadvisor_rating": "2.3/5",
+  "tripadvisor_reviews": "51",
+  "reviews": [
+    {
+      "author": "Tourist from USA",
+      "rating": 4,
+      "text": "Great location near Kurfürstendamm and the Kaiser Wilhelm Memorial Church. The pizza and pasta are authentic Italian. Friendly staff and reasonable prices for the area.",
+      "date": "March 2025",
+      "platform": "Google"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "This is my go-to spot for authentic Italian food in Charlottenburg. The homemade fresh pasta is incredible, and the tiramisu is the best I've had in Berlin. Very kind service!",
+      "date": "February 2025",
+      "platform": "Google"
+    },
+    {
+      "author": "Food Enthusiast",
+      "rating": 4,
+      "text": "Phenomenal true authentic Italian style pizza! The atmosphere is cozy with the fireplace, and they have live music some evenings. Perfect for a romantic dinner or casual lunch.",
+      "date": "January 2025",
+      "platform": "Yelp"
+    }
+  ]
+}
